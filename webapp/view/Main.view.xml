@@ -1,0 +1,70 @@
+<mvc:View
+    controllerName="com.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:table="sap.ui.table"
+    xmlns:core="sap.ui.core">
+ 
+  <Page title="sap.m.Table Properties Demo">
+<content>
+ 
+    <table:Table
+    rows="{/Employees}"
+    width="100%" 
+    alternateRowColors="true"
+    columnHeaderHeight="50"
+    columnHeaderVisible="true"
+    firstVisibleRow="5"
+    fixedColumnCount="1"
+    selectionBehavior="RowOnly"
+    showOverlay="false"
+    >
+ 
+    <!-- Columns --> 
+    <table:columns>
+ 
+        <table:Column>
+<Label text="Name"/>
+<table:template>
+<Text text="{name}"/>
+</table:template>
+</table:Column>
+ 
+        <table:Column>
+<Label text="Role"/>
+<table:template>
+<Text text="{role}"/>
+</table:template>
+</table:Column>
+ 
+        <table:Column>
+<Label text="Salary"/>
+<table:template>
+<Text text="{salary}"/>
+</table:template>
+</table:Column>
+
+          <table:Column>
+<Label text="Department"/>
+<table:template>
+<Text text="{Department}"/>
+</table:template>
+</table:Column>
+ 
+         <table:Column>
+<Label text="Age"/>
+<table:template>
+<Text text="{Age}"/>
+</table:template>
+</table:Column>
+ 
+       
+</table:columns>
+ 
+</table:Table>
+ 
+ 
+    </content>
+</Page>
+ 
+</mvc:View>
